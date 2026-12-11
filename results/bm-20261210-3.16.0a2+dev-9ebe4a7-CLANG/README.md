@@ -1,0 +1,35 @@
+# Results
+
+- fork: itamaro/tls_gnu2_bench
+- version: 3.16.0a2+dev
+- config: CLANG
+- commit hash: [9ebe4a7](https://github.com/itamaro/cpython/commit/9ebe4a7)
+- commit date: 2026-12-10T17:35:44-08:00
+- commit merge base: [84466d1469a8e4e4b637dbcb05079073d390aafd](https://github.com/python/cpython/commit/84466d1469a8e4e4b637dbcb05079073d390aafd)
+- ref: tls_gnu2_bench
+
+## linux x86_64 (vultr)
+
+- [GitHub Action run](https://github.com/facebookexperimental/free-threading-benchmarking/actions/runs/48712517788)
+- cpu model: Intel(R) Xeon(R) E-2286G CPU @ 4.00GHz
+- platform: Linux-6.8.0-87-generic-x86_64-with-glibc2.39
+- [raw results](bm-20261210-vultr-x86_64-itamaro-tls_gnu2_bench-3.16.0a2%2Bdev-9ebe4a7.json)
+
+### vs. 3.12.6
+
+- Geometric mean: 1.083x faster (HPT: reliability of 99.99%, 1.04x faster at 99th %ile)
+- Memory usage: 1.20x
+- missing benchmarks: aiohttp, asyncio_tcp, asyncio_tcp_ssl, chameleon, dask, flaskblogging, genshi_text, genshi_xml, gunicorn, mypy2, pickle, pickle_dict, pickle_list, sqlalchemy_declarative, sqlalchemy_imperative, sqlglot_normalize, sqlglot_optimize, sqlglot_parse, sqlglot_transpile, tornado_http, unpack_sequence, unpickle, unpickle_list
+- new benchmarks: connected_components, k_core, many_optionals, shortest_path, sphinx, sqlglot_v2_normalize, sqlglot_v2_optimize, sqlglot_v2_parse, sqlglot_v2_transpile, subparsers
+- [📄table](bm-20261210-vultr-x86_64-itamaro-tls_gnu2_bench-3.16.0a2%2Bdev-9ebe4a7-vs-3.12.6.md)
+- [📈time plot](bm-20261210-vultr-x86_64-itamaro-tls_gnu2_bench-3.16.0a2%2Bdev-9ebe4a7-vs-3.12.6.svg)
+
+### vs. 3.13.0rc2
+
+- Geometric mean: 1.046x faster (HPT: reliability of 99.56%, 1.00x faster at 99th %ile)
+- Memory usage: 1.18x
+- missing benchmarks: aiohttp, asyncio_tcp, asyncio_tcp_ssl, chameleon, dask, flaskblogging, genshi_text, genshi_xml, gunicorn, pickle, pickle_dict, pickle_list, sqlglot_normalize, sqlglot_optimize, sqlglot_parse, sqlglot_transpile, tornado_http, unpack_sequence, unpickle, unpickle_list
+- new benchmarks: connected_components, k_core, many_optionals, shortest_path, sphinx, sqlglot_v2_normalize, sqlglot_v2_optimize, sqlglot_v2_parse, sqlglot_v2_transpile, subparsers
+- [📄table](bm-20261210-vultr-x86_64-itamaro-tls_gnu2_bench-3.16.0a2%2Bdev-9ebe4a7-vs-3.13.0rc2.md)
+- [📈time plot](bm-20261210-vultr-x86_64-itamaro-tls_gnu2_bench-3.16.0a2%2Bdev-9ebe4a7-vs-3.13.0rc2.svg)
+
