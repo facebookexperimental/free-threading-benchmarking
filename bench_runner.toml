@@ -49,8 +49,10 @@ hostname = "macmini"
 available = true
 
 [plot]
-bases = ["3.12.6", "3.13.0rc2"]
-versions = [[3, 13], [3, 14]]
+# Note: bench_runner 1.6.4 hardcodes index 3 (4th entry) as JIT-only in
+# plot.py; adding [3, 16] requires upgrading to bench_runner 2.x.
+bases = ["3.12.6", "3.13.0rc2", "3.13.0rc2"]
+versions = [[3, 13], [3, 14], [3, 15]]
 runners = ["linux", "vultr", "macm4pro"]
 names = ["linux", "linux-vultr", "macos"]
 colors = ["C0", "C0", "C2"]
